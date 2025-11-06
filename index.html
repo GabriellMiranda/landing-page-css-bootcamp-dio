@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trilha de CSS da DIO - Aprenda CSS do zero ao avançado">
+    <title>Trilha de CSS - DIO</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <span class="logo-text">DIO</span>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="#sobre" class="nav__link">Sobre</a></li>
+                <li><a href="#aprender" class="nav__link">O que você vai aprender</a></li>
+                <li><a href="#beneficios" class="nav__link">Benefícios</a></li>
+                <li><a href="#inscricao" class="nav__link nav__link--cta">Inscrever-se</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Trilha de <span class="highlight">CSS</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Domine CSS do zero ao avançado e crie interfaces incríveis
+                    </p>
+                    <p class="hero__description">
+                        Aprenda as melhores práticas, técnicas modernas e transforme seus projetos com CSS profissional
+                    </p>
+                    <a href="#inscricao" class="btn btn--primary">Começar Agora</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre a Trilha -->
+        <section id="sobre" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre a Trilha</h2>
+                    <p class="section-description">
+                        Uma jornada completa para dominar CSS e criar interfaces modernas e responsivas
+                    </p>
+                </div>
+                <div class="about__content">
+                    <div class="about__card">
+                        <div class="about__icon">📚</div>
+                        <h3 class="about__card-title">Conteúdo Completo</h3>
+                        <p class="about__card-text">
+                            Aprenda desde os fundamentos até técnicas avançadas de CSS
+                        </p>
+                    </div>
+                    <div class="about__card">
+                        <div class="about__icon">🎯</div>
+                        <h3 class="about__card-title">Projetos Práticos</h3>
+                        <p class="about__card-text">
+                            Coloque em prática tudo que aprender com projetos reais
+                        </p>
+                    </div>
+                    <div class="about__card">
+                        <div class="about__icon">🚀</div>
+                        <h3 class="about__card-title">Aprenda no Seu Ritmo</h3>
+                        <p class="about__card-text">
+                            Estude quando e onde quiser, no seu próprio tempo
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O que você vai aprender -->
+        <section id="aprender" class="learning">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">O que você vai aprender</h2>
+                    <p class="section-description">
+                        Conteúdo estruturado para levar você do básico ao avançado
+                    </p>
+                </div>
+                <div class="learning__grid">
+                    <div class="learning__card">
+                        <div class="learning__number">01</div>
+                        <h3 class="learning__card-title">Fundamentos de CSS</h3>
+                        <ul class="learning__list">
+                            <li>Seletores e especificidade</li>
+                            <li>Box Model</li>
+                            <li>Display e posicionamento</li>
+                            <li>Cores e tipografia</li>
+                            <li>Unidades de medida</li>
+                        </ul>
+                    </div>
+                    <div class="learning__card">
+                        <div class="learning__number">02</div>
+                        <h3 class="learning__card-title">Layout e Flexbox</h3>
+                        <ul class="learning__list">
+                            <li>Flexbox completo</li>
+                            <li>Alinhamento e distribuição</li>
+                            <li>Layouts responsivos</li>
+                            <li>Grid básico</li>
+                            <li>Práticas de layout</li>
+                        </ul>
+                    </div>
+                    <div class="learning__card">
+                        <div class="learning__number">03</div>
+                        <h3 class="learning__card-title">CSS Grid</h3>
+                        <ul class="learning__list">
+                            <li>Grid Container e Items</li>
+                            <li>Linhas e colunas</li>
+                            <li>Áreas nomeadas</li>
+                            <li>Layouts complexos</li>
+                            <li>Grid responsivo</li>
+                        </ul>
+                    </div>
+                    <div class="learning__card">
+                        <div class="learning__number">04</div>
+                        <h3 class="learning__card-title">Responsividade</h3>
+                        <ul class="learning__list">
+                            <li>Media Queries</li>
+                            <li>Mobile First</li>
+                            <li>Breakpoints</li>
+                            <li>Imagens responsivas</li>
+                            <li>Viewport e unidades</li>
+                        </ul>
+                    </div>
+                    <div class="learning__card">
+                        <div class="learning__number">05</div>
+                        <h3 class="learning__card-title">Animações e Transições</h3>
+                        <ul class="learning__list">
+                            <li>Transitions</li>
+                            <li>Keyframes e Animations</li>
+                            <li>Transform</li>
+                            <li>Performance</li>
+                            <li>Animações avançadas</li>
+                        </ul>
+                    </div>
+                    <div class="learning__card">
+                        <div class="learning__number">06</div>
+                        <h3 class="learning__card-title">CSS Avançado</h3>
+                        <ul class="learning__list">
+                            <li>Variáveis CSS (Custom Properties)</li>
+                            <li>Pseudo-classes e pseudo-elementos</li>
+                            <li>Seletores avançados</li>
+                            <li>CSS Functions</li>
+                            <li>Pré-processadores</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefícios -->
+        <section id="beneficios" class="benefits">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Por que escolher esta trilha?</h2>
+                    <p class="section-description">
+                        Tudo que você precisa para se tornar um especialista em CSS
+                    </p>
+                </div>
+                <div class="benefits__content">
+                    <div class="benefits__item">
+                        <div class="benefits__icon">✅</div>
+                        <h3 class="benefits__title">Certificado de Conclusão</h3>
+                        <p class="benefits__text">
+                            Receba um certificado reconhecido ao finalizar a trilha
+                        </p>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__icon">👨‍🏫</div>
+                        <h3 class="benefits__title">Instrutores Especialistas</h3>
+                        <p class="benefits__text">
+                            Aprenda com profissionais experientes do mercado
+                        </p>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__icon">💼</div>
+                        <h3 class="benefits__title">Portfólio Prático</h3>
+                        <p class="benefits__text">
+                            Construa projetos reais para seu portfólio
+                        </p>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__icon">🤝</div>
+                        <h3 class="benefits__title">Comunidade Ativa</h3>
+                        <p class="benefits__text">
+                            Faça parte de uma comunidade de desenvolvedores
+                        </p>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__icon">🔄</div>
+                        <h3 class="benefits__title">Atualizações Constantes</h3>
+                        <p class="benefits__text">
+                            Conteúdo sempre atualizado com as melhores práticas
+                        </p>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__icon">📱</div>
+                        <h3 class="benefits__title">Acesso Mobile</h3>
+                        <p class="benefits__text">
+                            Estude de qualquer dispositivo, a qualquer hora
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inscrição -->
+        <section id="inscricao" class="cta">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Pronto para começar sua jornada?</h2>
+                    <p class="cta__description">
+                        Inscreva-se agora e comece a dominar CSS hoje mesmo
+                    </p>
+                    <a href="#" class="btn btn--primary btn--large">Inscrever-se Gratuitamente</a>
+                    <p class="cta__note">100% gratuito • Sem necessidade de cartão de crédito</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <span class="logo-text">DIO</span>
+                    <p class="footer__text">Transformando vidas através da educação</p>
+                </div>
+                <div class="footer__links">
+                    <h4 class="footer__title">Links</h4>
+                    <ul class="footer__list">
+                        <li><a href="#sobre" class="footer__link">Sobre</a></li>
+                        <li><a href="#aprender" class="footer__link">Conteúdo</a></li>
+                        <li><a href="#beneficios" class="footer__link">Benefícios</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4 class="footer__title">Redes Sociais</h4>
+                    <div class="footer__social-links">
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 DIO. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
